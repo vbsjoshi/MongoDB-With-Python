@@ -82,13 +82,3 @@ python aggregations.py        # Run both aggregation pipelines
 ```
 
 ---
-
-## 5. Sample Output & Screenshots Checklist
-
-*(Add screenshots of your terminal output and MongoDB Atlas Collections/Indexes here before pushing to GitHub)*
-
-* **Connection & Data Load:** `Loaded 6,000 documents into 'transactions' collection.`
-* **Explain Before Index:** `stage: COLLSCAN`, `totalDocsExamined: 6000`
-* **Explain After Index:** `stage: IXSCAN`, `totalDocsExamined: 6`
-* **Aggregation 1:** Fraud rate `%` ranked by `merchant_category` (`gaming`, `gift_cards`, `electronics`, etc.)
-* **Aggregation 2:** Top 10 customers ranked by total INR spend in their personal last 24 hours of activity.
